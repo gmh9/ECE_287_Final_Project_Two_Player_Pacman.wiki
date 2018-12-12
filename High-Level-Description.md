@@ -1,4 +1,4 @@
-**High-Level Description**
+# **High-Level Description**
 
 Our design uses 8 switches on the DE2-115 board for player input and the VGA display as output.  The design is a finite state machine that contains seven overarching states (Start Screen, Maze 1 wait screen, Maze 1, Maze 1 Winner Screen, Maze 2 wait screen, Maze 2, and Maze 2 Winner Screen).  The Maze 1 and Maze 2 states branch off to other states, such as player movement and collisions.  Each maze is 640x480 pixels.  Both players are 50x50 pixels, with the paths of the maze being 70 pixels wide to give some space for the players to move.  Each dot in the maze is 20x20 pixels.
 
